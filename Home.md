@@ -3,13 +3,10 @@
 **## Welcome to the Nuzanthra Wiki!**
 Table of Contents
 
-    [About Nuzanthra](https://www.nuzanthra.my.id/p/about.html)
-    [Mission and Vision](https://www.nuzanthra.my.id/p/privacy-policy.html)
-    [Key Features](https://www.nuzanthra.my.id/p/disclaimer.html)
-    [How to Contribute](https://chat.openai.com/c/ef59f1e0-fccb-42a2-8057-37337639def4#how-to-contribute)
-    [Community Guidelines](https://www.nuzanthra.my.id/p/terms-and-conditions.html)
-    [License](https://www.nuzanthra.my.id/p/contact-us.html)
-
+    [about nuzanthra](https://www.nuzanthra.my.id/p/about.html))
+    [Mission and vision](https://www.nuzanthra.my.id/p/privacy-policy.html)
+    [Key feature](https://www.nuzanthra.my.id/p/disclaimer.html)
+    [Nuzanthra's Sitemaps](https://www.nuzanthra.my.id/p/sitemap_12.html)
 **## About Nuzanthra**
 
 Nuzanthra is a dynamic community and blogging platform that celebrates the fusion of Nusantara's cultural richness with the mysteries of the universe. This section provides an overview of Nuzanthra's origins, objectives, and its significance in the intersection of culture and cosmos.
